@@ -124,7 +124,7 @@ class BehandlingerSearchCriteriaMapper(
             .filter { it.id in requestedTypeIds }
             .ifEmpty { ANKETEAM_LEDIGE_TYPER }
 
-    private fun mapItrTypes(requestedTypeIds: List<String>): List<Type> =
+    private fun mapITRTypes(requestedTypeIds: List<String>): List<Type> =
         requestedTypeIds.map { Type.of(it) }.ifEmpty { DEFAULT_I_TR_TYPES }
 
     private fun resolveEnhetensOppgaverTyper(requestedTypeIds: List<String>): List<Type> =
@@ -536,7 +536,7 @@ class BehandlingerSearchCriteriaMapper(
     fun toTildelteOppgaverSearchCriteria(queryParams: TildelteOppgaverITRQueryParams): TildelteOppgaverSearchCriteria {
         val permissions = resolvePermissions()
         return TildelteOppgaverSearchCriteria(
-            typer = mapItrTypes(queryParams.typer),
+            typer = mapITRTypes(queryParams.typer),
             ytelser = queryParams.ytelser.map { Ytelse.of(it) },
             hjemler = queryParams.hjemler.map { Hjemmel.of(it) },
             saksbehandlere = queryParams.tildelteSaksbehandlere,
@@ -559,7 +559,7 @@ class BehandlingerSearchCriteriaMapper(
     fun toOppgaverPaaVentSearchCriteria(queryParams: OppgaverPaaVentITRQueryParams): OppgaverPaaVentSearchCriteria {
         val permissions = resolvePermissions()
         return OppgaverPaaVentSearchCriteria(
-            typer = mapItrTypes(queryParams.typer),
+            typer = mapITRTypes(queryParams.typer),
             ytelser = queryParams.ytelser.map { Ytelse.of(it) },
             hjemler = queryParams.hjemler.map { Hjemmel.of(it) },
             saksbehandlere = queryParams.tildelteSaksbehandlere,
@@ -582,7 +582,7 @@ class BehandlingerSearchCriteriaMapper(
     fun toFerdigstilteOppgaverSearchCriteria(queryParams: FerdigstilteOppgaverITRQueryParams): FerdigstilteOppgaverSearchCriteria {
         val permissions = resolvePermissions()
         return FerdigstilteOppgaverSearchCriteria(
-            typer = mapItrTypes(queryParams.typer),
+            typer = mapITRTypes(queryParams.typer),
             ytelser = queryParams.ytelser.map { Ytelse.of(it) },
             hjemler = queryParams.hjemler.map { Hjemmel.of(it) },
             saksbehandlere = queryParams.tildelteSaksbehandlere,
@@ -606,7 +606,7 @@ class BehandlingerSearchCriteriaMapper(
     fun toLedigeOppgaverSearchCriteria(queryParams: LedigeOppgaverITRQueryParams): LedigeOppgaverSearchCriteria {
         val permissions = resolvePermissions()
         return LedigeOppgaverSearchCriteria(
-            typer = mapItrTypes(queryParams.typer),
+            typer = mapITRTypes(queryParams.typer),
             ytelser = queryParams.ytelser.map { Ytelse.of(it) },
             hjemler = queryParams.hjemler.map { Hjemmel.of(it) },
             sortField = mapSortField(queryParams.sortering),
