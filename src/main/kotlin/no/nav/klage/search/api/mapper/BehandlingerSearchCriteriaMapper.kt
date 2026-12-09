@@ -80,6 +80,7 @@ class BehandlingerSearchCriteriaMapper(
                 Type.BEGJAERING_OM_GJENOPPTAK_I_TRYGDERETTEN_FOER_2027,
                 Type.BEGJAERING_OM_GJENOPPTAK_ETTER_2027,
                 Type.BEGJAERING_OM_GJENOPPTAK_I_TRYGDERETTEN_ETTER_2027,
+                Type.BEHANDLING_ETTER_TRYGDERETTEN_OPPHEVET,
             )
 
         // Anke and gjenopptak types will eventually be zero for enhet outside of anketeam.
@@ -97,7 +98,6 @@ class BehandlingerSearchCriteriaMapper(
         private val ENHETENS_OPPGAVER_TILLATTE_TYPER_NEW =
             listOf(
                 Type.KLAGE,
-                Type.BEHANDLING_ETTER_TRYGDERETTEN_OPPHEVET,
                 Type.OMGJOERINGSKRAV,
             )
     }
