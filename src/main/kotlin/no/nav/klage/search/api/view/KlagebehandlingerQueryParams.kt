@@ -1,6 +1,5 @@
 package no.nav.klage.search.api.view
 
-import no.nav.klage.kodeverk.Type
 import no.nav.klage.search.domain.HelperStatus
 import java.time.LocalDate
 
@@ -147,17 +146,7 @@ data class EnhetensUferdigeOppgaverQueryParams(
 ) : CommonOppgaverQueryParams
 
 data class AnketeamFerdigstilteOppgaverQueryParams(
-    override var typer: List<String> =
-        listOf(
-            Type.ANKE_FOER_2027.id,
-            Type.ANKE_I_TRYGDERETTEN_FOER_2027.id,
-            Type.ANKE_ETTER_2027.id,
-            Type.ANKE_I_TRYGDERETTEN_ETTER_2027.id,
-            Type.BEGJAERING_OM_GJENOPPTAK_FOER_2027.id,
-            Type.BEGJAERING_OM_GJENOPPTAK_I_TRYGDERETTEN_FOER_2027.id,
-            Type.BEGJAERING_OM_GJENOPPTAK_ETTER_2027.id,
-            Type.BEGJAERING_OM_GJENOPPTAK_I_TRYGDERETTEN_ETTER_2027.id,
-        ),
+    override var typer: List<String> = emptyList(),
     override var ytelser: List<String> = emptyList(),
     override var hjemler: List<String> = emptyList(),
     override val rekkefoelge: Rekkefoelge? = Rekkefoelge.STIGENDE,
@@ -174,17 +163,7 @@ data class AnketeamFerdigstilteOppgaverQueryParams(
     FerdigstilteOppgaverQueryParams
 
 data class AnketeamOppgaverPaaVentQueryParams(
-    override var typer: List<String> =
-        listOf(
-            Type.ANKE_FOER_2027.id,
-            Type.ANKE_I_TRYGDERETTEN_FOER_2027.id,
-            Type.ANKE_ETTER_2027.id,
-            Type.ANKE_I_TRYGDERETTEN_ETTER_2027.id,
-            Type.BEGJAERING_OM_GJENOPPTAK_FOER_2027.id,
-            Type.BEGJAERING_OM_GJENOPPTAK_I_TRYGDERETTEN_FOER_2027.id,
-            Type.BEGJAERING_OM_GJENOPPTAK_ETTER_2027.id,
-            Type.BEGJAERING_OM_GJENOPPTAK_I_TRYGDERETTEN_ETTER_2027.id,
-        ),
+    override var typer: List<String> = emptyList(),
     override var ytelser: List<String> = emptyList(),
     override var hjemler: List<String> = emptyList(),
     override val rekkefoelge: Rekkefoelge? = Rekkefoelge.STIGENDE,
@@ -199,17 +178,7 @@ data class AnketeamOppgaverPaaVentQueryParams(
 ) : CommonOppgaverQueryParams
 
 data class AnketeamUferdigeOppgaverQueryParams(
-    override var typer: List<String> =
-        listOf(
-            Type.ANKE_FOER_2027.id,
-            Type.ANKE_I_TRYGDERETTEN_FOER_2027.id,
-            Type.ANKE_ETTER_2027.id,
-            Type.ANKE_I_TRYGDERETTEN_ETTER_2027.id,
-            Type.BEGJAERING_OM_GJENOPPTAK_FOER_2027.id,
-            Type.BEGJAERING_OM_GJENOPPTAK_I_TRYGDERETTEN_FOER_2027.id,
-            Type.BEGJAERING_OM_GJENOPPTAK_ETTER_2027.id,
-            Type.BEGJAERING_OM_GJENOPPTAK_I_TRYGDERETTEN_ETTER_2027.id,
-        ),
+    override var typer: List<String> = emptyList(),
     override var ytelser: List<String> = emptyList(),
     override var hjemler: List<String> = emptyList(),
     override val rekkefoelge: Rekkefoelge? = Rekkefoelge.STIGENDE,
@@ -224,13 +193,7 @@ data class AnketeamUferdigeOppgaverQueryParams(
 ) : CommonOppgaverQueryParams
 
 data class AnketeamLedigeOppgaverQueryParams(
-    override var typer: List<String> =
-        listOf(
-            Type.ANKE_FOER_2027.id,
-            Type.ANKE_ETTER_2027.id,
-            Type.BEGJAERING_OM_GJENOPPTAK_FOER_2027.id,
-            Type.BEGJAERING_OM_GJENOPPTAK_ETTER_2027.id,
-        ),
+    override var typer: List<String> = emptyList(),
     override var ytelser: List<String> = emptyList(),
     override var hjemler: List<String> = emptyList(),
     override val rekkefoelge: Rekkefoelge? = Rekkefoelge.STIGENDE,
@@ -242,13 +205,7 @@ data class AnketeamLedigeOppgaverQueryParams(
 ) : CommonOppgaverQueryParams
 
 data class TildelteOppgaverITRQueryParams(
-    override var typer: List<String> =
-        listOf(
-            Type.ANKE_I_TRYGDERETTEN_FOER_2027.id,
-            Type.BEGJAERING_OM_GJENOPPTAK_I_TRYGDERETTEN_FOER_2027.id,
-            Type.ANKE_I_TRYGDERETTEN_ETTER_2027.id,
-            Type.BEGJAERING_OM_GJENOPPTAK_I_TRYGDERETTEN_ETTER_2027.id,
-        ),
+    override var typer: List<String> = emptyList(),
     override var ytelser: List<String> = emptyList(),
     override var hjemler: List<String> = emptyList(),
     override val rekkefoelge: Rekkefoelge? = Rekkefoelge.STIGENDE,
@@ -263,13 +220,7 @@ data class TildelteOppgaverITRQueryParams(
 ) : CommonOppgaverQueryParams
 
 data class OppgaverPaaVentITRQueryParams(
-    override var typer: List<String> =
-        listOf(
-            Type.ANKE_I_TRYGDERETTEN_FOER_2027.id,
-            Type.BEGJAERING_OM_GJENOPPTAK_I_TRYGDERETTEN_FOER_2027.id,
-            Type.ANKE_I_TRYGDERETTEN_ETTER_2027.id,
-            Type.BEGJAERING_OM_GJENOPPTAK_I_TRYGDERETTEN_ETTER_2027.id,
-        ),
+    override var typer: List<String> = emptyList(),
     override var ytelser: List<String> = emptyList(),
     override var hjemler: List<String> = emptyList(),
     override val rekkefoelge: Rekkefoelge? = Rekkefoelge.STIGENDE,
@@ -284,13 +235,7 @@ data class OppgaverPaaVentITRQueryParams(
 ) : CommonOppgaverQueryParams
 
 data class LedigeOppgaverITRQueryParams(
-    override var typer: List<String> =
-        listOf(
-            Type.ANKE_I_TRYGDERETTEN_FOER_2027.id,
-            Type.BEGJAERING_OM_GJENOPPTAK_I_TRYGDERETTEN_FOER_2027.id,
-            Type.ANKE_I_TRYGDERETTEN_ETTER_2027.id,
-            Type.BEGJAERING_OM_GJENOPPTAK_I_TRYGDERETTEN_ETTER_2027.id,
-        ),
+    override var typer: List<String> = emptyList(),
     override var ytelser: List<String> = emptyList(),
     override var hjemler: List<String> = emptyList(),
     override val rekkefoelge: Rekkefoelge? = Rekkefoelge.STIGENDE,
@@ -302,13 +247,7 @@ data class LedigeOppgaverITRQueryParams(
 ) : CommonOppgaverQueryParams
 
 data class FerdigstilteOppgaverITRQueryParams(
-    override var typer: List<String> =
-        listOf(
-            Type.ANKE_I_TRYGDERETTEN_FOER_2027.id,
-            Type.BEGJAERING_OM_GJENOPPTAK_I_TRYGDERETTEN_FOER_2027.id,
-            Type.ANKE_I_TRYGDERETTEN_ETTER_2027.id,
-            Type.BEGJAERING_OM_GJENOPPTAK_I_TRYGDERETTEN_ETTER_2027.id,
-        ),
+    override var typer: List<String> = emptyList(),
     override var ytelser: List<String> = emptyList(),
     override var hjemler: List<String> = emptyList(),
     override val rekkefoelge: Rekkefoelge? = Rekkefoelge.STIGENDE,
