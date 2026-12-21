@@ -3,7 +3,6 @@ ingresses:
 externalHosts:
   - host: login.microsoftonline.com
   - host: hooks.slack.com
-  - host: klage-fss-proxy.prod-fss-pub.nais.io
   - host: kafka-schema-registry.nais.adeo.no
 springProfile: prod
 tenant: nav.no
